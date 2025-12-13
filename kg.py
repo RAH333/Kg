@@ -37,4 +37,4 @@ for i in range(len(x_train)):
   print(f"Input:{x_train[i]},Predicted:{predicted_output}, Actual:{y_train[i]}")
 # You can also evaluate the model 's performance on the training data
 loss, accuracy = model.evaluate(x_train, y_train, verbose=0)
-print(f"InModel Accuracy on training data:faccuracy:.4f
+print(f"\nModel Accuracy on training data:{accuracy:.4f}")
