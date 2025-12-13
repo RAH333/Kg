@@ -5,7 +5,7 @@ import numpy as np
 #1.Define the data (simple AND gate)
 #Inputs:[0, 0], [0, 1], [1, 0]. [1, 1]
 # 0utputs:0, 0, 0, 1
-xtrain = np.array([[0, 0], [0, 11], [1, 0], [1, 11]], dtype=np.float32)
+x_train = np.array([[0, 0], [0, 11], [1, 0], [1, 11]], dtype=np.float32)
 y_train = np.array([0, 0, 0, 1], dtype=np.float32)
 # 2.Build a simple model with a single neuron
 # We use a Sequential model, which is a linear stack of layers.
@@ -14,7 +14,7 @@ y_train = np.array([0, 0, 0, 1], dtype=np.float32)
 # input_shape=(2, ):The neuron expects 2 input features
 # activation='sigmoid': we use the sigmoid activation function, which outputs values between o and 1.
 model = keras.Sequential([
-keras.layers.Dense(units=1, input_shape=(2.), activation='sigmoid')
+keras.layers.Dense(units=1, input_shape=(2,), activation='sigmoid')
 ])
 #3.Compile the model
 # optimizer:How the model updates its weights (Adam is a popular choice).
