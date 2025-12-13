@@ -29,7 +29,7 @@ print("Training the single neuron model...")
 model.fit(x_train, y_train, epochs=1000, verbose=0) # verbose=0 to keep output clean
 print("Training complete.")
 # 5，Test the model
-print("InTesting the trained neuron:"")
+print("InTesting the trained neuron:")
 predictions = model.predict(x_train)
 #Display predictions and compare with actual outputs
 for i in range(len(x_train))
