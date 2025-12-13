@@ -5,7 +5,7 @@ import numpy as np
 #1.Define the data (simple AND gate)
 #Inputs:[0, 0], [0, 1], [1, 0]. [1, 1]
 # 0utputs:0, 0, 0, 1
-xtrain = mp.array([[0, 0], [0, 11], [1, 0], [1, 11]], dtype=mp.float32)
+xtrain = np.array([[0, 0], [0, 11], [1, 0], [1, 11]], dtype=np.float32)
 y_train = np.array([0, 0, 0, 1], dtype=np.float32)
 # 2.Build a simple model with a single neuron
 # We use a Sequential model, which is a linear stack of layers.
