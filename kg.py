@@ -34,7 +34,7 @@ predictions = model.predict(x_train)
 #Display predictions and compare with actual outputs
 for i in range(len(x_train)):
   predicted_output = 1 if predictions[i] >0.5 else 0 # Threshold at 0.5 for binary output
-  print(f"Input:(x_train[i]),Predicted:fpredicted_output), Actual:fy_train[i]r”)
+  print(f"Input:{x_train[i]},Predicted:{predicted_output}, Actual:{y_train[i]}")
 # You can also evaluate the model 's performance on the training data
 loss, accuracy = model.evaluate(x_train, y_train, verbose=0)
 print(f"InModel Accuracy on training data:faccuracy:.4f
